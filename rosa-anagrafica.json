@@ -830,5 +830,18 @@
   "scadenza contratto": "30/06/2027",
   "in rosa": "juniores",
   "transfermarkt": ""
+ },
+ {
+  "numero maglia": "32",
+  "nome": "Roberto",
+  "cognome": "Convitto",
+  "ruolo": "attaccante",
+  "under/over": "over",
+  "data di nascita": "04/05/1996",
+  "età": "30,6",
+  "tipologia contratto": "acquisto definitivo",
+  "scadenza contratto": "30/06/2027",
+  "in rosa": "sì",
+  "transfermarkt": "https://www.transfermarkt.it/roberto-convitto/leistungsdatendetails/spieler/425226"
  }
 ]
