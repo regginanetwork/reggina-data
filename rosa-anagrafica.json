@@ -843,5 +843,18 @@
   "scadenza contratto": "30/06/2027",
   "in rosa": "sì",
   "transfermarkt": "https://www.transfermarkt.it/roberto-convitto/leistungsdatendetails/spieler/425226"
+ },
+ {
+  "numero maglia": "",
+  "nome": "Filippo",
+  "cognome": "Calabrese",
+  "ruolo": "centrocampista",
+  "under/over": "under (2008)",
+  "data di nascita": "17/12/2008",
+  "età": "18",
+  "tipologia contratto": "in prestito",
+  "scadenza contratto": "30/06/2027",
+  "in rosa": "",
+  "transfermarkt": "https://www.transfermarkt.it/filippo-calabrese/profil/spieler/1318410"
  }
 ]
